@@ -1,0 +1,116 @@
+<html>
+<head>
+<meta name="viewport" content="width=device-width , initial-scale=1.0">
+<style>
+*{
+box-sizing: border-box;
+}
+.row: :after {
+content:" ";
+clear: both;
+display: table;
+}
+[class*="col-"] {
+float: left;
+padding:15px;
+}
+html{
+font- family: "Arial, Sans-serif;
+}
+/*Header */
+.header {
+background-color: #003366;
+color:white
+padding:15px;
+text-align: center;
+}
+/*Menu*/
+.menu ul {
+list- style- type: none;
+margin: 0;
+padding: 0;
+}
+.menu li {
+padding: 10px;
+margin-bottom:7px;
+background-color: #3366cc;
+color: #ffffff
+box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24);
+}
+.menu li :hover {
+background-color:#0099cc;
+}
+/*Content*/
+.aside {
+background-color:#33b5e5;
+padding: 15px;
+color: white
+text-align: center;
+font-size: 14px;
+}
+/*Footer*/
+.footer {
+background-color:#0099cc;
+color: white;
+text-align: center;
+font-size:12px
+padding: 15px;
+}
+/*  Mobile  */
+[class*="col-"] {
+width:100%;
+}
+@media only screen and (min-width: 600px) {
+/* For tables: */
+.col-s-3 {width:25%;}
+.col-s-6 {width: 50%;}
+.col-s-9 {width: 75%;}
+.col-s-12 {width:100%;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<h1> S.E.S. Polytechnic' Solapur</h1>
+</div>
+
+<div class="row">
+
+  <div class="col-3 col-s-3 menu">
+<ul>
+<li>Home</li>
+<li>Departments</li>
+<li>Courses</li>
+<li>Contact</li>
+</ul>
+</div>
+
+<div class="col-6 col-s-9">
+<h1>About College</h1>
+<p>
+	S.E.S. Polytechnic is a reputed<br> technical institute in Solapur.<br>
+	It provides diploma education in engineering and focuses on <br>practical knowledge , innovation , and skill development.
+</p>
+</div>
+ <div class="col-3 col-s-12">
+<div class="aside">
+<h2>What?</h2>
+<p>Diploma Engineering College</p>
+ <h2>Where?</h2>
+<p>Solapur , Maharashtra</p>
+ <h2>Why?</h2>
+<p>Quality Technical Education</p>
+</div>
+</div>
+
+</div>
+  <div class="footer">
+<p>Resize the browser to see responsive effect |@ S.E.S. Polytechnic</p>
+</div>
+
+</body>
+</html>
+ 
+
